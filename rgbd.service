@@ -1,0 +1,11 @@
+[Unit]
+Description=Automatic RGB effects for mousepad and headphone stand
+After=pipewire.service
+
+[Service]
+ExecStart=%h/.local/bin/rgbd
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target
